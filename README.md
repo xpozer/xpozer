@@ -6,23 +6,28 @@ I build local-first AI tools for Windows: practical, private, and safety-first.
 
 ### [JARVIS Windows Standalone](https://github.com/xpozer/jarvis-windows-standalone)
 
-A local-first Windows AI operator for everyday PC work.
+A local-first Windows AI operator for all-day PC work.
 
-JARVIS helps with:
+JARVIS is built around:
 
 - dictation and editable drafts
 - local document Q&A with sources
 - browser research with captured references
-- safe approved actions
-- visible memory controls
-- diagnostics that explain what happened
+- open loops, reminders, and daily context
+- communication drafts and visible approvals
+- memory controls that explain what is stored and why
 
-The product thesis is simple: everyday AI becomes more useful when it is also inspectable, bounded, and under the user's control.
+The product thesis is simple: useful AI should also be inspectable, bounded, and under the user's control.
 
 ## What I care about
 
 - local-first software
-- useful AI over flashy demos
+- AI that stays useful beyond a single demo moment
 - explicit safety boundaries
 - Windows experiences that feel normal to install and use
-- open systems that remain understandable as they grow
+- systems that remain understandable as they grow
+
+## Ecosystem
+
+- Main product: [jarvis-windows-standalone](https://github.com/xpozer/jarvis-windows-standalone)
+- Specialist extension: [jarvis-industrial-de](https://github.com/xpozer/jarvis-industrial-de)
